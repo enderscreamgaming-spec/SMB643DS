@@ -1,0 +1,12 @@
+{
+  "sourceTriangles": 50000,
+  "triangles": 6000,
+  "vertices": 5882,
+  "simplificationError": 0.0018174066208302975,
+  "texture": [
+    256,
+    256
+  ],
+  "geometrySource": "user mario_builder_64.3ds",
+  "textureSource": "user original GLB converted to OBJ"
+}

@@ -1,0 +1,13 @@
+{
+  "CIA": "C:\\Users\\cdela\\Documents\\Codex\\2026-12-25\\peu\\work\\mb64\\build\\native\\mb64.cia",
+  "cgfxBytes": 362600,
+  "maximumBytes": 524288,
+  "bannerBytes": 331440,
+  "embeddedCGFXMatchesSource": true,
+  "ciaContentMatchesCXI": true,
+  "exefsHashesValid": true,
+  "gameExecutableUnchanged": true,
+  "hardwareHomeMenuTested": false,
+  "sha256CIA": "9ac13b406b3d38af04adbc0f0ab07f03619ed1aafccfd7ebca2b76dcb46b5a5c",
+  "sha256CGFX": "2d2ee3a079d36cd7826cab7da96e94b4db437e66795adeaad83ee72c70ce601f"
+}
