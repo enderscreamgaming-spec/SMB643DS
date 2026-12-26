@@ -1,0 +1,14 @@
+{
+  "version": "0.2",
+  "levelsDirectory": "/3ds/MB64/levels/",
+  "import": "Play loaded Communaute.MB64 from levels, with 21 tiles and 9 objects",
+  "export": "save_level wrote /levels/Communaute.MB64; v1.1 header, counts and payload length verified",
+  "legacyMigration": "host tests passed: copies originals, preserves conflicts, does not reimport deleted files",
+  "format": "N64 byte-compatible MB64 codec tested",
+  "extensions": [
+    ".mb64",
+    ".MB64"
+  ],
+  "runtime": "Azahar 2125.1.2 in Old 3DS mode",
+  "physicalConsole": "Previous release reported working on Old 3DS by user; this update not yet hardware tested"
+}
