@@ -1,0 +1,24 @@
+{
+  "source": "C:/Users/cdela/Downloads/mario_builder_64.glb",
+  "vertices": 35856,
+  "triangles": 50000,
+  "bounds": [
+    {
+      "min": -0.9872057437896729,
+      "max": 0.9983971118927002
+    },
+    {
+      "min": -0.66267329454422,
+      "max": 0.6802113652229309
+    },
+    {
+      "min": -0.09788831323385239,
+      "max": 0.09651485830545425
+    }
+  ],
+  "notes": [
+    "Static OBJ geometry with normals and texture coordinates",
+    "PBR metallic/roughness material cannot be represented exactly by classic MTL",
+    "CIA now embeds a separate optimized 3D CGFX derived from the supplied 3D Studio model; full original OBJ retained here"
+  ]
+}
